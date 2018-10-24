@@ -4,4 +4,4 @@ Put your arrival information here:
 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|---------------|---------------------|-----------------------
-Example someone[@someone](https://twitter.com/someone) | By car | Thursday afternoon | x places available in the car from Brussels
+Amedee [@amedee](https://twitter.com/amedee) | By car (Cambio) | Thursday evening | 3 places available in the car from Antwerp (Devoxx)
