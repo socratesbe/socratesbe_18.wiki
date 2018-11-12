@@ -9,4 +9,5 @@ _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ |
 
 Name              | Destination | Time of departure     | Comments
 ------------------|---------------|---------------------|-----------------------
+_Jeroen De Dauw [@JeroenDeDauw](https://twitter.com/JeroenDeDauw)_ | Liege (Liege Guillemins station) | Sunday 13:00-15:30 | 
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _city/direction_ | _e.g: 11:00 Sunday_ | 
