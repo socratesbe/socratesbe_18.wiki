@@ -1,1 +1,1 @@
-hello world!
+* Agile technical practices: scroll through the book [agiletechpraxis](https://github.com/socratesbe/socratesbe_18/wiki/agiletechpraxis)
