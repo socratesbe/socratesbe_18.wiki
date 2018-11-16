@@ -1,4 +1,4 @@
-* [Writing stuff](https://github.com/socratesbe/socratesbe_18/wiki/Writing-Stuff)
-* Agile technical practices: scroll through the book [agiletechpraxis](https://github.com/socratesbe/socratesbe_18/wiki/agiletechpraxis)
-* [Monica HQ](www.monicahq.com) open source personal relationship manager - [https://github.com/monica-hq](https://github.com/monica-hq)
-* Text adventure game session: [inform7](http://inform7.com/download/) for writing parser-based games; [Spider & Web](http://textadventures.co.uk/games/view/qski30iszearnimjkrzvag/spider-and-web) addictive game
+* **[Writing stuff](https://github.com/socratesbe/socratesbe_18/wiki/Writing-Stuff)**
+* **Agile technical practices**: scroll through the book [agiletechpraxis](https://github.com/socratesbe/socratesbe_18/wiki/agiletechpraxis)
+* **Monica HQ**: open source personal relationship manager - www.monicahq.com; https://github.com/monica-hq
+* **Text adventure game session**: [inform7](http://inform7.com/download/) for writing parser-based games; [Spider & Web](http://textadventures.co.uk/games/view/qski30iszearnimjkrzvag/spider-and-web) addictive game
