@@ -1,1 +1,2 @@
+* [Writing stuff](https://github.com/socratesbe/socratesbe_18/wiki/Writing-Stuff)
 * Agile technical practices: scroll through the book [agiletechpraxis](https://github.com/socratesbe/socratesbe_18/wiki/agiletechpraxis)
