@@ -1,1 +1,1 @@
-![post it notes](https://files.slack.com/files-pri/T0A7W9V7C-FE59MRAGL/20181116_123220.jpg)
+![](https://files.slack.com/files-pri/T0A7W9V7C-FE59MRAGL/20181116_123220.jpg)
