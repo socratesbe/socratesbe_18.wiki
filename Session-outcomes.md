@@ -5,3 +5,4 @@
 * **ADHD** [In ADHD we shared the problems of the condition and we connected on many of them](https://github.com/socratesbe/socratesbe_18/wiki/ADHD)
 * **Feedback workshop**: In the [Feedback Workshop](https://github.com/socratesbe/socratesbe_18/wiki/Feedback-Workshop) we discussed the styles of feedback, how to give feedback and how we can receive feedback
 * **Mob programming 101**: In the [mob programming 101](https://github.com/socratesbe/socratesbe_18/wiki/MOB-Programming-101) session we reviwed the basics of the technique and shared experinces
+* **Music Session**: during the first afternoon there was a [Medieval music](https://github.com/socratesbe/socratesbe_18/wiki/Music-Session) session! YAY
