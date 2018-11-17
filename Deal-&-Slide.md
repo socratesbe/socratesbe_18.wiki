@@ -13,6 +13,12 @@ Dispose the stickies in 3 different buckets, Small Medium and Large, and estimat
 ### Step 3: Level 2 T-Shirt sizing
 Make a new set of buckets for each column, so to obtain a situation like in figure
 ![Second level T-Shirt sizing](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_140416.jpg)
+Again estimate the buckets relatively, and if something seems too large for the main container, just move it in medium.
+Repeat for medium and large, and keep in mind that when overflowing from large, probably you have a sticker with an alternative name of the project
+![T-Shirt sizing Level 2 and some conclusion](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_142911.jpg)
 
+### Step 4: Estimation
 
-The technique in itself is simple:
+We start estimating the first column (Small -Small) with 2 Story Points: we put 2 and not one because it is extremely likely that we are going to find tasks or stories smaller than those there; 2 makes most sense.
+
+Then you estimate the second column, putting the question: "Is this 50%ish more or the double of the previous?" If it is 50%, you put the next Fibonacci number (3), else you skip a Fibonacci number(5)
