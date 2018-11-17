@@ -1,0 +1,1 @@
+![Mob programming remarks](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_123248.jpg)
