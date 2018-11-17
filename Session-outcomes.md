@@ -7,3 +7,4 @@
 * **Mob programming 101**: In the [mob programming 101](https://github.com/socratesbe/socratesbe_18/wiki/MOB-Programming-101) session we reviewed the basics of the technique and shared experiences
 * **Music Session**: during the first afternoon there was a [Medieval music](https://github.com/socratesbe/socratesbe_18/wiki/Music-Session) session! YAY
 * **The courage to be disliked**: we talked a lot of the [Addlerian Psychology](https://github.com/socratesbe/socratesbe_18/wiki/The-courage-to-be-disliked) and that we are not in charge of how others feel about us
+* **Leading UP**: an experience report and discussion, [slideware](https://www.slideshare.net/bernardvanderbeken/leading-up-session-socrates-belgium-conference).
