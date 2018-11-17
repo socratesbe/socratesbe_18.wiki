@@ -1,0 +1,1 @@
+![Notes on the courage to be disliked](https://lh4.googleusercontent.com/-JQA5RnEMMUCaEb9Hkf-HPCAVKENjj_6soR5WdAXUI9FqTdEe-MOasvZrdlt12Ot6gbQ7eZnHKtxUw=w1920-h919)
