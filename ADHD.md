@@ -2,6 +2,6 @@
 
 ### We also discussed some content from these 
 
-[https://www.thegreatcoursesplus.com/show/boosting_your_emotional_intelligence](Emotionla intelligence course)
+[Emotional intelligence course](https://www.thegreatcoursesplus.com/show/boosting_your_emotional_intelligence)
 
 [Brain based strategies](https://www.thegreatcoursesplus.com/show/outsmart_yourself_brain_based_strategies_to_a_better_you)
