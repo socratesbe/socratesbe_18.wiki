@@ -1,1 +1,1 @@
-![](https://files.slack.com/files-pri/T0A7W9V7C-FE59MRAGL/20181116_123220.jpg)
+![Session Outcome](https://lh6.googleusercontent.com/PORFKjJsG-jxt02GpjaIEcar0VT3s22bE_0PwI-UucWo1ZuMJx_TVQxm0N8w07DXkbz3gQ5e_0Z8Mg=w1920-h919)
