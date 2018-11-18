@@ -11,4 +11,12 @@
 
 
 
-![Non Vioent comminication Schema](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_160906.jpg)
+![Non Violent communication Schema](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_160906.jpg)
+
+## Addenda
+We also discussed other options other than the main focus of the talk 
+
+### Non violent tango
+We also discussed the _physical_ version of the construct, in which every participant get closer and closer to the other, the more they go towards the other with what they say.
+[Tango setup](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_155459.jpg)
+
