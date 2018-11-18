@@ -4,9 +4,9 @@
 
 ## The formula
 
-* **When** + <Specific observation>
-* **I feel** + <feeling>
-* **Because I am needing***
+* **When** + `<Specific observation>`
+* **I feel** + `<feeling>`
+* **Because I am needing*** + `<need>`
 
 
 
