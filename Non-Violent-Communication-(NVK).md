@@ -20,3 +20,5 @@ We also discussed other options other than the main focus of the talk
 We also discussed the _physical_ version of the construct, in which every participant get closer and closer to the other, the more they go towards the other with what they say.
 [Tango setup](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_155459.jpg)
 
+And there are some additional steps to get in the right mood
+![Tango trampoline](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_155934.jpg)
