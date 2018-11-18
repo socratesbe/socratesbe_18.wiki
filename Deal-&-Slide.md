@@ -22,3 +22,5 @@ Repeat for medium and large, and keep in mind that when overflowing from large, 
 We start estimating the first column (Small -Small) with 2 Story Points: we put 2 and not one because it is extremely likely that we are going to find tasks or stories smaller than those there; 2 makes most sense.
 
 Then you estimate the second column, putting the question: "Is this 50%ish more or the double of the previous?" If it is 50%, you put the next Fibonacci number (3), else you skip a Fibonacci number(5)
+
+At 21 Story point we stop "putting or skipping" and start putting 100(sp)-200(sp)-300(sp): the rationale is that the level of uncertainty of the sticker is way too high.
