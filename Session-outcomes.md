@@ -8,5 +8,5 @@
 * **Music Session**: during the first afternoon there was a [Medieval music](https://github.com/socratesbe/socratesbe_18/wiki/Music-Session) session! YAY
 * **The courage to be disliked**: we talked a lot of the [Addlerian Psychology](https://github.com/socratesbe/socratesbe_18/wiki/The-courage-to-be-disliked) and that we are not in charge of how others feel about us
 * **Leading UP**: an experience report and discussion, [slideware](https://www.slideshare.net/bernardvanderbeken/leading-up-session-socrates-belgium-conference).
-* **Deal & Slide**: we discovered this wonderful technique!
-* **Non violent communication**: we learned how we can [communicate](https://github.com/socratesbe/socratesbe_18/wiki/Non-Violent-Communication-(NVK))our feeling to others
+* **Deal & Slide**: we [learned](https://github.com/socratesbe/socratesbe_18/wiki/Deal-&-Slide) this wonderful technique!
+* **Non violent communication**: we learned how we can [communicate](https://github.com/socratesbe/socratesbe_18/wiki/Non-Violent-Communication-(NVK)) our feeling to others
