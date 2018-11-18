@@ -6,7 +6,8 @@
 
 * **When** + `<Specific observation>`
 * **I feel** + `<feeling>`
-* **Because I am needing*** + `<need>`
+* **Because I am needing** + `<need>`
+* **And therefore i would like to make a request** + `<request>`
 
 
 
