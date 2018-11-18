@@ -22,3 +22,7 @@ We also discussed the _physical_ version of the construct, in which every partic
 
 And there are some additional steps to get in the right mood
 ![Tango trampoline](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_155934.jpg)
+
+### More suggestions
+We came out with more suggestions, in case you practice that for a while and you get it to some spin
+![More options](https://github.com/Endeios/resources_socrates_be_2018/blob/master/20181117_162950.jpg)
